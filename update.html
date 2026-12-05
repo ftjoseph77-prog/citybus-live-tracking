@@ -1,0 +1,8 @@
+ <p>എന്റെ സമയം: <div id="clock"></div></p>
+ <script>
+ function update() {
+ document.getElementById('clock').innerText = new Date().toLocaleString();
+ }
+ setInterval(update, 1000);
+ update();
+ </script>
